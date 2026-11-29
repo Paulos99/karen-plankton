@@ -1,0 +1,11 @@
+# Секреты. В репозитории только имена переменных.
+.env
+.env.*
+*.pem
+*sa-key*.json
+*service-account*.json
+device_token
+
+# Кэш Graphify и маркер с абсолютным путём машины.
+graphify-out/cache/
+graphify-out/.graphify_root

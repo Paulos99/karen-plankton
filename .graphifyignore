@@ -1,0 +1,20 @@
+# Служебное и тяжёлое. Код реквизита (app.js, commands.js, dance.js, backend/src) индексируется.
+vosk/
+audio/
+*.tar.gz
+*.ogg
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.svg
+*.ico
+graphify-out/
+.specify/
+.cursor/
+specs/
+
+# В этих двух файлах уже лежат идентификаторы облака. В граф их не копируем.
+backend/deploy.sh
+backend/gw.yaml

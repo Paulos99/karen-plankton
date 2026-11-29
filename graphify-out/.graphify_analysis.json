@@ -1,0 +1,382 @@
+{
+  "communities": {
+    "0": [
+      "base64",
+      "hashlib",
+      "json",
+      "os",
+      "queue",
+      "re",
+      "shutil",
+      "subprocess",
+      "sys",
+      "threading",
+      "time",
+      "tools_gen_audio",
+      "tools_gen_audio_v2",
+      "tools_gen_audio_v3",
+      "tools_gen_audio_v3_items",
+      "tools_gen_audio_v3_items_w",
+      "tools_gen_audio_v3_speed",
+      "tools_gen_audio_v3_synth",
+      "tools_gen_audio_v3_tts_text",
+      "tools_gen_audio_v3_worker",
+      "tools_gen_audio_walk",
+      "tools_lines_v2",
+      "tools_lines_v2_cmd",
+      "tools_lines_v2_l",
+      "tools_lines_v4",
+      "tools_lines_v4_line_from",
+      "tools_lines_v4_seg_file",
+      "tools_lines_v4_segs",
+      "tools_lines_v4_walk",
+      "urllib_request"
+    ],
+    "1": [
+      "backend_src_index",
+      "backend_src_index_bodybuf",
+      "backend_src_index_chat",
+      "backend_src_index_clamp",
+      "backend_src_index_crypto",
+      "backend_src_index_fetcht",
+      "backend_src_index_globalhits",
+      "backend_src_index_handler",
+      "backend_src_index_hdrs",
+      "backend_src_index_hits",
+      "backend_src_index_json",
+      "backend_src_index_limited",
+      "backend_src_index_normalize",
+      "backend_src_index_origins",
+      "backend_src_index_set",
+      "backend_src_index_states",
+      "backend_src_index_stt",
+      "backend_src_index_tokenok",
+      "backend_src_index_tts",
+      "backend_src_index_up",
+      "backend_src_index_up_constructor",
+      "backend_src_index_upstream",
+      "backend_src_index_voices",
+      "ref_crypto"
+    ],
+    "2": [
+      "dance",
+      "dance_make",
+      "dance_make_at",
+      "dance_make_bg",
+      "dance_make_burst",
+      "dance_make_drawgreet",
+      "dance_make_drawlove",
+      "dance_make_drawpose",
+      "dance_make_eq",
+      "dance_make_face",
+      "dance_make_fillglow",
+      "dance_make_fit",
+      "dance_make_floorwave",
+      "dance_make_frame",
+      "dance_make_glow",
+      "dance_make_stepparts",
+      "dance_make_txt"
+    ],
+    "3": [
+      "commands",
+      "commands_allfiles",
+      "commands_branch",
+      "commands_byid",
+      "commands_data",
+      "commands_hasname",
+      "commands_intent",
+      "commands_line",
+      "commands_match",
+      "commands_parse",
+      "commands_phrasehit",
+      "commands_pick",
+      "commands_stripname",
+      "commands_sys",
+      "commands_yesno"
+    ],
+    "4": [
+      "app",
+      "app_asr",
+      "app_dance",
+      "app_lastlatency",
+      "app_micflow",
+      "app_mictarget",
+      "app_posing",
+      "app_renderinstall",
+      "app_resize",
+      "app_setmicidx",
+      "app_setvolume",
+      "app_showvol",
+      "app_voltarget",
+      "app_volumeflow"
+    ],
+    "5": [
+      "app_backend",
+      "app_grammar",
+      "app_handletext",
+      "app_listen",
+      "app_loveoff",
+      "app_loveon",
+      "app_newturn",
+      "app_newwakerec",
+      "app_onwake",
+      "app_pausedance",
+      "app_processclip",
+      "app_stopdance"
+    ],
+    "6": [
+      "io",
+      "struct",
+      "tarfile",
+      "tools_build_slim_model",
+      "tools_build_slim_model_add",
+      "tools_build_slim_model_rationale_1",
+      "tools_build_slim_model_words",
+      "tools_build_slim_model_words_i32",
+      "tools_build_slim_model_words_i64",
+      "tools_build_slim_model_words_s",
+      "zipfile"
+    ],
+    "7": [
+      "app_clearmood",
+      "app_fakevoice",
+      "app_marklatency",
+      "app_playblob",
+      "app_playbuf",
+      "app_rms",
+      "app_sayline",
+      "app_showsubs",
+      "app_turnllm",
+      "app_wakemute"
+    ],
+    "8": [
+      "backend",
+      "backend_chat",
+      "backend_cloud",
+      "backend_cloud_req",
+      "backend_health",
+      "backend_randomline",
+      "backend_stt",
+      "backend_tts",
+      "backend_validate"
+    ],
+    "9": [
+      "app_ac",
+      "app_ensurewake",
+      "app_keepawake",
+      "app_mictap",
+      "app_openmic",
+      "app_renderwake",
+      "app_startrecord",
+      "app_stopwake"
+    ],
+    "10": [
+      "app_closecam",
+      "app_closemic",
+      "app_drawframe",
+      "app_fx",
+      "app_photoflow",
+      "app_stop",
+      "app_stopaudio",
+      "app_svgfile"
+    ],
+    "11": [
+      "app_draw",
+      "app_fetchmodel",
+      "app_loadasr",
+      "app_openmenu",
+      "app_renderasr",
+      "app_startmodel",
+      "app_state"
+    ],
+    "12": [
+      "tools_lines_v3",
+      "tools_lines_v3_cmd",
+      "tools_lines_v3_l",
+      "tools_lines_v3_mk",
+      "tools_lines_v3_ncmd",
+      "tools_lines_v3_walk"
+    ],
+    "13": [
+      "app_clip",
+      "app_endpose",
+      "app_nextpose",
+      "app_posingflow",
+      "app_warmdecode"
+    ],
+    "14": [
+      "app_greetflow",
+      "app_mood",
+      "app_setmood",
+      "app_setstate",
+      "app_showface"
+    ],
+    "15": [
+      "backend_src_package",
+      "backend_src_package_main",
+      "backend_src_package_name",
+      "backend_src_package_private",
+      "backend_src_package_version"
+    ],
+    "16": [
+      "app_dancetick",
+      "app_resumedance",
+      "app_setbeatvisual",
+      "app_startdance"
+    ],
+    "17": [
+      "sw",
+      "sw_files"
+    ],
+    "18": [
+      "emotions"
+    ]
+  },
+  "cohesion": {
+    "0": 0.12183908045977011,
+    "1": 0.16304347826086957,
+    "2": 0.23529411764705882,
+    "3": 0.21904761904761905,
+    "4": 0.2087912087912088,
+    "5": 0.3181818181818182,
+    "6": 0.2,
+    "7": 0.3111111111111111,
+    "8": 0.25,
+    "9": 0.39285714285714285,
+    "10": 0.35714285714285715,
+    "11": 0.38095238095238093,
+    "12": 0.4,
+    "13": 0.4,
+    "14": 0.4,
+    "15": 0.4,
+    "16": 0.5,
+    "17": 1.0,
+    "18": 1.0
+  },
+  "gods": [
+    {
+      "id": "app_sayline",
+      "label": "sayLine()",
+      "degree": 21
+    },
+    {
+      "id": "app_setstate",
+      "label": "setState()",
+      "degree": 20
+    },
+    {
+      "id": "app_handletext",
+      "label": "handleText()",
+      "degree": 18
+    },
+    {
+      "id": "app_listen",
+      "label": "listen()",
+      "degree": 18
+    },
+    {
+      "id": "dance_make",
+      "label": "make()",
+      "degree": 16
+    },
+    {
+      "id": "app_stop",
+      "label": "stop()",
+      "degree": 14
+    },
+    {
+      "id": "app_photoflow",
+      "label": "photoFlow()",
+      "degree": 12
+    },
+    {
+      "id": "app_newturn",
+      "label": "newTurn()",
+      "degree": 11
+    },
+    {
+      "id": "app_playbuf",
+      "label": "playBuf()",
+      "degree": 10
+    },
+    {
+      "id": "app_turnllm",
+      "label": "turnLLM()",
+      "degree": 10
+    }
+  ],
+  "surprises": [
+    {
+      "source": "stop()",
+      "target": "ensureWake()",
+      "source_files": [
+        "app.js",
+        "app.js"
+      ],
+      "confidence": "INFERRED",
+      "relation": "indirect_call",
+      "note": "Bridges community 10 → community 9"
+    },
+    {
+      "source": "loadAsr()",
+      "target": "ensureWake()",
+      "source_files": [
+        "app.js",
+        "app.js"
+      ],
+      "confidence": "INFERRED",
+      "relation": "indirect_call",
+      "note": "Bridges community 11 → community 9"
+    },
+    {
+      "source": "handleText()",
+      "target": "photoFlow()",
+      "source_files": [
+        "app.js",
+        "app.js"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 10 → community 5"
+    },
+    {
+      "source": "photoFlow()",
+      "target": "clip()",
+      "source_files": [
+        "app.js",
+        "app.js"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 10 → community 13"
+    },
+    {
+      "source": "photoFlow()",
+      "target": "playBuf()",
+      "source_files": [
+        "app.js",
+        "app.js"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 10 → community 7"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `listen()` connect `Community 5` to `Community 4`, `Community 7`, `Community 9`, `Community 10`, `Community 11`, `Community 13`, `Community 14`?",
+      "why": "High betweenness centrality (0.003) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 2 inferred relationships involving `setState()` (e.g. with `app.js` and `mood()`) actually correct?",
+      "why": "`setState()` has 2 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.12183908045977011 - nodes in this community are weakly interconnected."
+    }
+  ]
+}
