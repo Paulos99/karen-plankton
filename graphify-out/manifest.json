@@ -1,0 +1,120 @@
+{
+  "anim.css": {
+    "mtime": 1795947717.738854,
+    "seen": 1795948070.9025462,
+    "ast_hash": "f6652e01fe2bc18c92a8c3d6e05e9793",
+    "semantic_hash": "f6652e01fe2bc18c92a8c3d6e05e9793",
+    "ast_empty": true
+  },
+  "app.js": {
+    "mtime": 1795947717.738854,
+    "seen": 1795948070.9025517,
+    "ast_hash": "e830b16e95ed745d952d6c2ab2950566",
+    "semantic_hash": "e830b16e95ed745d952d6c2ab2950566"
+  },
+  "assets/emotions.json": {
+    "mtime": 1795947717.738854,
+    "seen": 1795948070.9025908,
+    "ast_hash": "381a0e355fdd1e5f397bea16ea9112e9",
+    "semantic_hash": "381a0e355fdd1e5f397bea16ea9112e9",
+    "ast_empty": true
+  },
+  "backend.js": {
+    "mtime": 1795947717.7468543,
+    "seen": 1795948070.9025927,
+    "ast_hash": "5fbc09980c0703d019d24befa73e3cd6",
+    "semantic_hash": "5fbc09980c0703d019d24befa73e3cd6"
+  },
+  "backend/src/index.js": {
+    "mtime": 1795947717.7468543,
+    "seen": 1795948070.9026132,
+    "ast_hash": "9adde5f97ebfb2af39e88574550b1652",
+    "semantic_hash": "9adde5f97ebfb2af39e88574550b1652"
+  },
+  "backend/src/package.json": {
+    "mtime": 1795947717.7468543,
+    "seen": 1795948070.9026365,
+    "ast_hash": "a6d66a65b177f4fd86ab055852410993",
+    "semantic_hash": "a6d66a65b177f4fd86ab055852410993"
+  },
+  "commands.js": {
+    "mtime": 1795947717.7468543,
+    "seen": 1795948070.9026551,
+    "ast_hash": "0b57c1d1ac9e405bcce9c5515c8a4101",
+    "semantic_hash": "0b57c1d1ac9e405bcce9c5515c8a4101"
+  },
+  "commands.json": {
+    "mtime": 1795947717.7508543,
+    "seen": 1795948070.9026694,
+    "ast_hash": "5b0856e53008f44a1405e273f356e71f",
+    "semantic_hash": "5b0856e53008f44a1405e273f356e71f",
+    "ast_empty": true
+  },
+  "dance.js": {
+    "mtime": 1795947717.7508543,
+    "seen": 1795948070.9026706,
+    "ast_hash": "918f8d9d7261b90bfa25f37b322e3f90",
+    "semantic_hash": "918f8d9d7261b90bfa25f37b322e3f90"
+  },
+  "emotions.js": {
+    "mtime": 1795947717.7508543,
+    "seen": 1795948070.9026845,
+    "ast_hash": "273e249d5872258a498abb3fa39097ec",
+    "semantic_hash": "273e249d5872258a498abb3fa39097ec"
+  },
+  "styles.css": {
+    "mtime": 1795947717.7508543,
+    "seen": 1795948070.902698,
+    "ast_hash": "0a784b2bdb7b0c86922402b49a6261fa",
+    "semantic_hash": "0a784b2bdb7b0c86922402b49a6261fa",
+    "ast_empty": true
+  },
+  "sw.js": {
+    "mtime": 1795947717.7508543,
+    "seen": 1795948070.9027,
+    "ast_hash": "c5fca2a8c93368d918db2e76ae6fef8f",
+    "semantic_hash": "c5fca2a8c93368d918db2e76ae6fef8f"
+  },
+  "tools/build_slim_model.py": {
+    "mtime": 1795947717.7508543,
+    "seen": 1795948070.9027143,
+    "ast_hash": "b5d45b71ff5ce7d4beef8dccf2e5f69d",
+    "semantic_hash": "b5d45b71ff5ce7d4beef8dccf2e5f69d"
+  },
+  "tools/gen_audio.py": {
+    "mtime": 1795947717.7508543,
+    "seen": 1795948070.9027321,
+    "ast_hash": "463d8cef2aba8c96d4058ba0fa0007d2",
+    "semantic_hash": "463d8cef2aba8c96d4058ba0fa0007d2"
+  },
+  "tools/gen_audio_v2.py": {
+    "mtime": 1795947717.7508543,
+    "seen": 1795948070.902748,
+    "ast_hash": "e0d91caf2830a2150967952d471c0a0f",
+    "semantic_hash": "e0d91caf2830a2150967952d471c0a0f"
+  },
+  "tools/gen_audio_v3.py": {
+    "mtime": 1795947717.7508543,
+    "seen": 1795948070.902764,
+    "ast_hash": "bc9b3441e893b89291dbeaa201365175",
+    "semantic_hash": "bc9b3441e893b89291dbeaa201365175"
+  },
+  "tools/lines_v2.py": {
+    "mtime": 1795947717.7508543,
+    "seen": 1795948070.9027786,
+    "ast_hash": "1cdd1c8f26a225c3eac318ef5c63fabf",
+    "semantic_hash": "1cdd1c8f26a225c3eac318ef5c63fabf"
+  },
+  "tools/lines_v3.py": {
+    "mtime": 1795947717.7508543,
+    "seen": 1795948070.9027934,
+    "ast_hash": "e323a51de00c43dff9ece46eadd88331",
+    "semantic_hash": "e323a51de00c43dff9ece46eadd88331"
+  },
+  "tools/lines_v4.py": {
+    "mtime": 1795947717.7508543,
+    "seen": 1795948070.902808,
+    "ast_hash": "e348b448d6e9b85c249201f020e98add",
+    "semantic_hash": "e348b448d6e9b85c249201f020e98add"
+  }
+}
